@@ -1,0 +1,247 @@
+course_id,course_title,category,level,course_format,instructor_id,duration_hours,num_lessons,list_price,language,launch_date,last_updated_date,has_certificate,has_projects
+CRS001,Excel for Data Analysis - Foundations,Data & Analytics,Beginner,Hybrid,INS008,52,105,10799,Hinglish,2023-08-15,2025-05-31,Y,Y
+CRS002,Excel for Data Analysis - Practitioner,Data & Analytics,Intermediate,Self-Paced,INS006,13,24,1899,English,2024-09-27,2024-09-27,Y,Y
+CRS003,Excel for Data Analysis - Advanced Masterclass,Data & Analytics,Advanced,Hybrid,INS011,65,129,10399,Hindi,2021-11-14,2021-12-15,N,N
+CRS004,SQL for Analysts - Foundations,Data & Analytics,Beginner,Self-Paced,INS003,12,22,2199,Hinglish,2021-10-31,2022-02-15,Y,Y
+CRS005,SQL for Analysts - Practitioner,Data & Analytics,Intermediate,Self-Paced,INS009,16,30,2899,English,2021-11-08,2022-02-01,Y,Y
+CRS006,SQL for Analysts - Advanced Masterclass,Data & Analytics,Advanced,Hybrid,INS009,39,83,7899,English,2022-08-30,2025-05-31,Y,Y
+CRS007,Power BI Dashboards - Foundations,Data & Analytics,Beginner,Self-Paced,INS007,13,19,2099,English,2021-03-09,2022-05-29,Y,N
+CRS008,Power BI Dashboards - Practitioner,Data & Analytics,Intermediate,Self-Paced,INS005,14,22,4099,Hindi,2022-11-03,2025-05-02,Y,Y
+CRS009,Power BI Dashboards - Advanced Masterclass,Data & Analytics,Advanced,Hybrid,INS007,30,54,14599,Hinglish,2022-05-31,2022-07-05,N,Y
+CRS010,Tableau Storytelling - Foundations,Data & Analytics,Beginner,Self-Paced,INS012,17,35,1199,English,2022-10-31,2023-02-04,Y,N
+CRS011,Tableau Storytelling - Practitioner,Data & Analytics,Intermediate,Self-Paced,INS004,31,63,3699,English,2025-09-12,2025-09-12,N,Y
+CRS012,Tableau Storytelling - Advanced Masterclass,Data and Analytics,Advanced,Hybrid,INS008,33,53,7199,English,2023-12-21,2025-07-06,Y,Y
+CRS013,Python for Data Analysis - Foundations,Data & Analytics,Beginner,Self-Paced,INS005,20,31,1699,English,2023-01-29,2025-09-09,Y,N
+CRS014,Python for Data Analysis - Practitioner,Data and Analytics,Intermediate,Hybrid,INS002,61,107,6199,Hindi,2023-01-18,2023-03-26,Y,Y
+CRS015,Python for Data Analysis - Advanced Masterclass,Data & Analytics,Advanced,Live Cohort,INS001,115,189,29199,English,2025-06-08,2025-10-04,Y,Y
+CRS016,Statistics for Analysts - Foundations,Data & Analytics,Beginner,Self-Paced,INS002,6,12,1399,Hinglish,2022-11-25,2023-01-20,Y,N
+CRS017,Statistics for Analysts - Practitioner,Data & Analytics,Intermediate,Hybrid,INS011,67,129,11199,English,2024-07-18,2024-10-18,Y,N
+CRS018,Statistics for Analysts - Advanced Masterclass,Data & Analytics,Advanced,Self-Paced,INS012,46,78,4099,English,2022-10-08,2022-11-10,Y,Y
+CRS019,Data Cleaning & Wrangling - Foundations,Data & Analytics,Beginner,Self-Paced,INS001,13,21,1099,English,2025-09-14,2025-09-14,Y,Y
+CRS020,Data Cleaning & Wrangling - Practitioner,Data & Analytics,Intermediate,Self-Paced,INS012,13,18,3299,English,2024-06-14,2024-07-10,Y,Y
+CRS021,Data Cleaning & Wrangling - Advanced Masterclass,Data and Analytics,Advanced,Hybrid,INS008,63,96,10099,English,2022-11-13,2025-03-04,Y,Y
+CRS022,Business Analytics Case Studies - Foundations,Data & Analytics,Beginner,Self-Paced,INS004,0,17,1599,English,2024-01-05,2025-03-17,Y,Y
+CRS023,Business Analytics Case Studies - Practitioner,Data and Analytics,Intermediate,Self-Paced,INS006,31,44,2899,English,2021-10-22,2025-06-21,Y,N
+CRS024,Business Analytics Case Studies - Advanced Masterclass,Data & Analytics,Advanced,Live Cohort,INS010,129,156,44399,Hinglish,2025-07-16,2025-09-13,N,N
+CRS025,Python Programming - Foundations,Programming,Beginner,Self-Paced,INS015,9,18,599,Hinglish,2025-07-16,2025-11-14,Y,N
+CRS026,Python Programming - Practitioner,Programming,Intermediate,Hybrid,INS022,35,49,11499,Hinglish,2022-07-27,2022-09-08,Y,Y
+CRS027,Python Programming - Advanced Masterclass,Programming,Advanced,Live Cohort,INS016,124,229,47599,English,2021-02-12,2021-03-14,Y,N
+CRS028,Java Fundamentals - Foundations,Programming,Beginner,Self-Paced,INS019,17,35,1599,Hinglish,2022-07-23,2022-10-02,Y,Y
+CRS029,Java Fundamentals - Practitioner,Programming,Intermediate,Self-Paced,INS016,18,22,3899,Hinglish,2022-08-03,2022-10-22,Y,Y
+CRS030,Java Fundamentals - Advanced Masterclass,Programming,Advanced,Hybrid,INS023,49,96,8399,English,2021-08-24,2023-02-25,N,Y
+CRS031,JavaScript & React - Foundations,Programming,Beginner,Self-Paced,INS014,15,22,1199,English,2025-05-31,2025-05-31,Y,Y
+CRS032,JavaScript & React - Practitioner,Programming,Intermediate,Hybrid,INS014,65,110,6899,English,2024-03-11,2024-03-28,N,Y
+CRS033,JavaScript & React - Advanced Masterclass,Programming,Advanced,Hybrid,INS013,70,144,13799,English,2021-07-06,2024-08-03,Y,N
+CRS034,Data Structures & Algorithms - Foundations,Programming,Beginner,Self-Paced,INS013,11,14,2199,Hindi,2025-03-28,2025-11-03,N,N
+CRS035,Data Structures & Algorithms - Practitioner,Programming,Intermediate,Hybrid,INS024,63,132,14299,English,2021-11-07,2022-12-19,Y,N
+CRS036,Data Structures & Algorithms - Advanced Masterclass,Programming,Advanced,Live Cohort,INS024,101,184,30099,English,2021-10-22,2025-12-08,Y,Y
+CRS037,Backend with Node.js - Foundations,Programming,Beginner,Self-Paced,INS016,10,20,1599,English,2024-12-10,2025-02-02,Y,Y
+CRS038,Backend with Node.js - Practitioner,Programming,Intermediate,Self-Paced,INS019,28,54,3899,Hindi,2020-08-27,2025-10-03,Y,N
+CRS039,Backend with Node.js - Advanced Masterclass,Programming,Advanced,Live Cohort,INS024,93,148,24399,English,2023-01-14,2023-04-17,Y,N
+CRS040,C++ Problem Solving - Foundations,Programming,Beginner,Self-Paced,INS021,17,34,2299,Hinglish,2022-02-16,2022-06-22,Y,Y
+CRS041,C++ Problem Solving - Practitioner,Programming,Intermediate,Self-Paced,INS016,26,37,2799,,2024-08-19,2024-09-04,Y,N
+CRS042,C++ Problem Solving - Advanced Masterclass,Programming,Advanced,Live Cohort,INS023,64,105,47099,English,2025-03-09,2025-08-06,N,Y
+CRS043,Full-Stack Web Development - Foundations,Programming,Beginner,Self-Paced,INS017,17,37,1899,English,2021-03-15,2025-11-23,Y,Y
+CRS044,Full-Stack Web Development - Practitioner,Programming,Intermediate,Self-Paced,INS020,17,22,3099,Hinglish,2021-07-26,2021-10-06,Y,Y
+CRS045,Full-Stack Web Development - Advanced Masterclass,Programming,Advanced,Hybrid,INS022,31,61,14099,Hinglish,2021-05-24,2021-07-03,Y,Y
+CRS046,Git & Software Practices - Foundations,Programming,Beginner,Self-Paced,INS013,9,16,1699,English,2021-11-19,2022-02-10,Y,Y
+CRS047,Git & Software Practices - Practitioner,Programming,Intermediate,Self-Paced,INS022,13,22,2699,Hinglish,2022-11-20,2023-02-18,Y,Y
+CRS048,Git & Software Practices - Advanced Masterclass,Programming,Advanced,Live Cohort,INS018,100,137,37999,Hinglish,2021-05-04,2025-10-09,Y,Y
+CRS049,Machine Learning Essentials - Foundations,AI & ML,Beginner,Self-Paced,INS026,18,21,1399,English,2024-10-20,2025-06-06,Y,Y
+CRS050,Machine Learning Essentials - Practitioner,AI & Machine Learning,Intermediate,Self-Paced,INS036,30,45,2899,English,2022-09-05,2025-05-12,Y,Y
+CRS051,Machine Learning Essentials - Advanced Masterclass,AI & Machine Learning,Advanced,Self-Paced,INS032,29,50,4599,Hinglish,2023-11-30,2024-10-20,Y,Y
+CRS052,Deep Learning with PyTorch - Foundations,AI & Machine Learning,Beginner,Self-Paced,INS034,12,16,799,English,2022-08-12,2024-03-06,Y,N
+CRS053,Deep Learning with PyTorch - Practitioner,AI & Machine Learning,Intermediate,Self-Paced,INS027,26,36,2699,Hinglish,2025-07-23,2025-11-27,Y,N
+CRS054,Deep Learning with PyTorch - Advanced Masterclass,AI & Machine Learning,Advanced,Self-Paced,INS029,24,43,4699,English,2023-03-16,2023-05-09,Y,N
+CRS055,Generative AI for Professionals - Foundations,AI & Machine Learning,Beginner,Self-Paced,INS026,10,12,1699,English,2024-10-24,2025-10-11,N,Y
+CRS056,Generative AI for Professionals - Practitioner,AI & ML,Intermediate,Self-Paced,INS035,23,44,3799,Hinglish,2022-05-10,2022-06-16,Y,Y
+CRS057,Generative AI for Professionals - Advanced Masterclass,AI & Machine Learning,Advanced,Hybrid,INS025,53,66,7099,English,2025-09-12,2025-09-12,Y,Y
+CRS058,Prompt Engineering - Foundations,AI & Machine Learning,Beginner,Self-Paced,INS032,16,22,1899,English,2023-02-12,2025-09-13,Y,Y
+CRS059,Prompt Engineering - Practitioner,AI & Machine Learning,Intermediate,Hybrid,INS031,55,120,8999,English,2025-04-05,2025-12-28,Y,Y
+CRS060,Prompt Engineering - Advanced Masterclass,AI & Machine Learning,Advanced,Live Cohort,INS034,126,164,36799,English,2024-01-31,2024-02-10,Y,N
+CRS061,NLP with Transformers - Foundations,AI & Machine Learning,Beginner,Self-Paced,INS035,12,26,1899,Hinglish,2023-01-14,2024-08-05,Y,N
+CRS062,NLP with Transformers - Practitioner,AI & Machine Learning,Intermediate,Hybrid,INS031,39,53,13899,English,2025-02-22,2025-10-21,Y,Y
+CRS063,NLP with Transformers - Advanced Masterclass,AI & Machine Learning,Advanced,Hybrid,INS025,40,77,14899,English,2022-09-24,2022-12-24,Y,N
+CRS064,Computer Vision Projects - Foundations,AI & Machine Learning,Beginner,Self-Paced,INS036,20,24,1699,English,2023-05-10,2025-11-25,N,Y
+CRS065,Computer Vision Projects - Practitioner,AI & Machine Learning,Intermediate,Self-Paced,INS027,14,18,3599,,2024-11-24,2024-11-24,Y,Y
+CRS066,Computer Vision Projects - Advanced Masterclass,AI & Machine Learning,Advanced,Hybrid,INS029,41,86,13999,Hinglish,2025-09-13,2025-10-20,Y,N
+CRS067,MLOps in Practice - Foundations,AI & ML,Beginner,Self-Paced,INS030,9,11,1099,Hinglish,2024-10-04,2024-12-23,Y,Y
+CRS068,MLOps in Practice - Practitioner,AI & Machine Learning,Intermediate,Self-Paced,INS033,35,57,3499,English,2021-04-20,2025-12-20,Y,Y
+CRS069,MLOps in Practice - Advanced Masterclass,AI & Machine Learning,Advanced,Live Cohort,INS028,71,96,17999,Hinglish,2023-05-18,2025-05-20,Y,Y
+CRS070,AI for Business Leaders - Foundations,AI & Machine Learning,Beginner,Self-Paced,INS034,12,16,999,English,2021-12-02,2022-01-15,Y,Y
+CRS071,AI for Business Leaders - Practitioner,AI & Machine Learning,Intermediate,Hybrid,INS027,51,73,9999,English,2023-07-18,2023-10-20,Y,Y
+CRS072,AI for Business Leaders - Advanced Masterclass,AI & ML,Advanced,Live Cohort,INS035,84,132,32399,English,2023-02-07,2024-03-10,N,Y
+CRS073,AWS Cloud Practitioner - Foundations,Cloud & DevOps,Beginner,Self-Paced,INS044,9,12,1699,Hinglish,2023-10-05,2024-11-20,Y,N
+CRS074,AWS Cloud Practitioner - Practitioner,Cloud & DevOps,Intermediate,Hybrid,INS047,42,51,7099,Tamil,2020-07-30,2025-11-18,Y,Y
+CRS075,AWS Cloud Practitioner - Advanced Masterclass,Cloud & DevOps,Advanced,Hybrid,INS037,57,86,6699,Hinglish,2021-08-24,2025-07-15,Y,Y
+CRS076,Azure Fundamentals - Foundations,Cloud & DevOps,Beginner,Self-Paced,INS045,7,15,1699,,2021-08-25,2023-02-23,Y,N
+CRS077,Azure Fundamentals - Practitioner,Cloud & DevOps,Intermediate,Self-Paced,INS039,16,32,3499,English,2020-11-27,2023-07-24,Y,Y
+CRS078,Azure Fundamentals - Advanced Masterclass,Cloud & DevOps,Advanced,Hybrid,INS043,44,61,14599,English,2024-06-09,2024-11-05,Y,Y
+CRS079,Docker & Kubernetes - Foundations,Cloud & DevOps,Beginner,Self-Paced,INS048,10,15,1399,,2021-09-21,2025-09-05,Y,N
+CRS080,Docker & Kubernetes - Practitioner,Cloud & DevOps,Intermediate,Hybrid,INS045,33,45,6299,Hindi,2024-04-09,2025-06-16,Y,Y
+CRS081,Docker & Kubernetes - Advanced Masterclass,Cloud & DevOps,Advanced,Hybrid,INS045,55,101,9199,,2021-04-13,2023-09-04,Y,Y
+CRS082,CI/CD Pipelines - Foundations,Cloud & DevOps,Beginner,Hybrid,INS037,41,55,9299,English,2023-05-18,2024-02-03,N,Y
+CRS083,CI/CD Pipelines - Practitioner,Cloud & DevOps,Intermediate,Self-Paced,INS042,23,46,2399,English,2023-04-23,2025-01-08,Y,N
+CRS084,CI/CD Pipelines - Advanced Masterclass,Cloud & DevOps,Advanced,Hybrid,INS039,34,45,11099,English,2021-09-04,2025-07-02,Y,Y
+CRS085,Linux Administration - Foundations,Cloud & DevOps,Beginner,Self-Paced,INS040,7,12,2299,English,2020-07-02,2020-07-11,Y,Y
+CRS086,Linux Administration - Practitioner,Cloud & DevOps,Intermediate,Self-Paced,INS040,17,27,4399,English,2021-05-04,2025-04-27,Y,Y
+CRS087,Linux Administration - Advanced Masterclass,Cloud & DevOps,Advanced,Self-Paced,INS038,54,115,6399,English,2021-03-18,2024-07-16,Y,Y
+CRS088,Terraform Infrastructure - Foundations,Cloud & DevOps,Beginner,Self-Paced,INS037,11,21,999,English,2023-11-15,2024-01-04,Y,Y
+CRS089,Terraform Infrastructure - Practitioner,Cloud & DevOps,Intermediate,Self-Paced,INS043,18,26,3199,English,2021-04-11,2025-08-09,Y,Y
+CRS090,Terraform Infrastructure - Advanced Masterclass,Cloud & DevOps,Advanced,Live Cohort,INS046,96,115,28699,English,2023-03-06,2025-11-20,Y,Y
+CRS091,Cybersecurity Basics - Foundations,Cloud & DevOps,Beginner,Self-Paced,INS043,16,26,1799,English,2021-03-02,2025-08-03,Y,Y
+CRS092,Cybersecurity Basics - Practitioner,Cloud & DevOps,Intermediate,Hybrid,INS045,70,98,11599,English,2021-09-25,2025-07-10,Y,Y
+CRS093,Cybersecurity Basics - Advanced Masterclass,cloud devops,Advanced,Live Cohort,INS038,124,237,28099,Hinglish,2022-03-12,2022-04-12,Y,Y
+CRS094,Site Reliability Engineering - Foundations,Cloud & DevOps,Beginner,Self-Paced,INS046,16,32,1599,Hindi,2021-06-21,2021-08-26,Y,Y
+CRS095,Site Reliability Engineering - Practitioner,Cloud & DevOps,Intermediate,Self-Paced,INS041,32,67,2399,English,2022-09-20,2025-03-28,Y,Y
+CRS096,Site Reliability Engineering - Advanced Masterclass,cloud devops,Advanced,Hybrid,INS048,32,49,8799,English,2022-03-11,2022-05-16,Y,Y
+CRS097,Product Management - Foundations,Business & Management,Beginner,Self-Paced,INS056,20,41,1999,English,2024-07-08,2025-11-06,Y,Y
+CRS098,Product Management - Practitioner,Business & Management,Intermediate,Self-Paced,INS054,28,35,2899,Hinglish,2022-11-08,2024-06-27,Y,N
+CRS099,Product Management - Advanced Masterclass,Business & Management,Advanced,Live Cohort,INS049,106,127,34399,English,2022-08-14,2022-12-07,Y,N
+CRS100,Project Management - Foundations,Business & Management,Beginner,Self-Paced,INS050,9,17,999,English,2025-06-23,2025-07-04,Y,Y
+CRS101,Project Management - Practitioner,Business & Management,,Hybrid,INS052,55,95,8699,English,2021-02-08,2024-12-12,Y,Y
+CRS102,Project Management - Advanced Masterclass,Business & Management,Advanced,Hybrid,INS051,37,67,6799,English,2020-12-27,2021-02-08,Y,Y
+CRS103,Business Strategy - Foundations,Business & Management,Beginner,Self-Paced,INS053,10,16,999,Hindi,2021-01-10,2025-11-07,Y,Y
+CRS104,Business Strategy - Practitioner,Business & Management,Intermediate,Hybrid,INS058,64,83,7099,English,2022-10-11,2022-11-03,Y,N
+CRS105,Business Strategy - Advanced Masterclass,Business & Management,Advanced,Live Cohort,INS060,98,118,40799,English,2024-05-26,2025-11-29,Y,N
+CRS106,Operations Management - Foundations,Business & Management,Beginner,Self-Paced,INS057,18,29,899,English,2021-10-11,2025-12-11,Y,Y
+CRS107,Operations Management - Practitioner,Business & Management,Intermediate,Hybrid,INS049,68,81,12399,English,2022-03-22,2024-08-17,N,Y
+CRS108,Operations Management - Advanced Masterclass,Business & Management,Advanced,Hybrid,INS052,54,97,0,Hindi,2023-05-10,2024-07-05,Y,N
+CRS109,People Management - Foundations,Business & Management,Beginner,Self-Paced,INS057,13,20,1399,English,2021-09-12,2022-12-21,N,Y
+CRS110,People Management - Practitioner,Business & Management,Intermediate,Self-Paced,INS051,33,67,2899,English,2021-02-02,2021-05-09,Y,Y
+CRS111,People Management - Advanced Masterclass,Business & Management,Advanced,Live Cohort,INS059,69,149,26599,Hinglish,2023-11-08,2024-02-18,Y,Y
+CRS112,Startup Fundamentals - Foundations,Business & Management,Beginner,Self-Paced,INS056,0,15,1399,Hindi,2024-08-25,2025-05-03,Y,Y
+CRS113,Startup Fundamentals - Practitioner,Business & Management,Intermediate,Self-Paced,INS057,18,28,3499,Hinglish,2020-11-21,2025-01-03,Y,N
+CRS114,Startup Fundamentals - Advanced Masterclass,Business & Management,Advanced,Live Cohort,INS053,65,134,25499,Hinglish,2024-06-16,2024-12-09,N,Y
+CRS115,Agile & Scrum - Foundations,Business & Management,Beginner,Hybrid,INS060,36,73,5699,Hinglish,2025-07-26,2025-11-07,Y,N
+CRS116,Agile & Scrum - Practitioner,Business & Management,Intermediate,Hybrid,INS049,52,88,5399,Hinglish,2023-09-13,2025-07-28,Y,Y
+CRS117,Agile & Scrum - Advanced Masterclass,Business & Management,Advanced,Self-Paced,INS050,45,96,3799,English,2021-07-24,2023-06-13,Y,Y
+CRS118,Business Communication - Foundations,Business & Management,Beginner,Self-Paced,INS055,19,33,1199,English,2024-11-18,2025-12-25,Y,Y
+CRS119,Business Communication - Practitioner,Business & Management,Intermediate,Self-Paced,INS050,30,41,2299,Hinglish,2020-12-11,2020-12-28,Y,Y
+CRS120,Business Communication - Advanced Masterclass,Business & Management,Advanced,Hybrid,INS059,42,57,7299,Hindi,2022-10-11,2025-08-16,Y,Y
+CRS121,Financial Modeling - Foundations,Finance & Accounting,Beginner,Self-Paced,INS063,10,20,1899,Hinglish,2020-07-28,2025-01-26,Y,N
+CRS122,Financial Modeling - Practitioner,Finance & Accounting,Intermediate,Self-Paced,INS062,33,61,4299,Hindi,2024-08-22,2025-07-12,N,Y
+CRS123,Financial Modeling - Advanced Masterclass,Finance & Accounting,Advanced,Hybrid,INS072,50,70,11999,English,2024-11-26,2025-02-28,Y,N
+CRS124,Stock Market Investing - Foundations,Finance & Accounting,Beginner,Self-Paced,INS068,17,28,1599,English,2022-01-22,2022-12-15,N,N
+CRS125,Stock Market Investing - Practitioner,Finance & Accounting,Intermediate,Hybrid,INS065,63,131,5799,Hinglish,2021-04-13,2024-09-12,Y,Y
+CRS126,Stock Market Investing - Advanced Masterclass,Finance & Accounting,Advanced,Live Cohort,INS070,89,167,26299,English,2021-06-15,2021-08-29,Y,Y
+CRS127,Corporate Finance - Foundations,Finance & Accounting,Beginner,Self-Paced,INS070,17,30,1499,English,2022-08-26,2024-03-08,Y,N
+CRS128,Corporate Finance - Practitioner,Finance & Accounting,Intermediate,Self-Paced,INS071,19,25,3999,English,2024-08-16,2024-10-05,Y,Y
+CRS129,Corporate Finance - Advanced Masterclass,Finance & Accounting,Advanced,Live Cohort,INS069,119,158,44799,English,2022-07-07,2025-11-02,Y,Y
+CRS130,GST & Taxation - Foundations,Finance & Accounting,Beginner,Self-Paced,INS062,17,32,999,English,2023-08-18,2025-01-29,Y,N
+CRS131,GST & Taxation - Practitioner,Finance & Accounting,Intermediate,Self-Paced,INS069,28,58,3399,English,2025-08-11,2025-11-23,Y,Y
+CRS132,GST & Taxation - Advanced Masterclass,Finance & Accounting,Advanced,Hybrid,INS064,39,53,10099,English,2025-02-09,2025-03-15,Y,Y
+CRS133,Accounting with Tally - Foundations,Finance & Accounting,Beginner,Self-Paced,INS061,7,8,1499,English,2020-07-07,2020-08-21,Y,Y
+CRS134,Accounting with Tally - Practitioner,Finance & Accounting,Intermediate,Self-Paced,INS066,27,58,1799,Hinglish,2023-10-18,2024-02-14,N,Y
+CRS135,Accounting with Tally - Advanced Masterclass,Finance & Accounting,Advanced,Hybrid,INS072,36,76,14699,English,2023-06-07,2024-01-01,Y,N
+CRS136,Personal Finance - Foundations,Finance & Accounting,Beginner,Self-Paced,INS069,10,14,1199,English,2022-12-21,2025-02-17,Y,N
+CRS137,Personal Finance - Practitioner,Finance & Accounting,Intermediate,Self-Paced,INS062,19,35,2499,English,2023-06-11,2023-11-19,Y,Y
+CRS138,Personal Finance - Advanced Masterclass,Finance & Accounting,Advanced,Self-Paced,INS071,30,50,4399,English,2022-09-24,2025-08-28,Y,Y
+CRS139,Risk Management - Foundations,Finance & Accounting,Beginner,Hybrid,INS066,60,90,7199,English,2023-02-24,2024-10-07,Y,Y
+CRS140,Risk Management - Practitioner,Finance & Accounting,Intermediate,Self-Paced,INS067,18,26,3199,Hinglish,2022-11-18,2024-12-02,Y,Y
+CRS141,Risk Management - Advanced Masterclass,Finance & Accounting,Advanced,Live Cohort,INS067,114,229,25399,English,2021-06-26,2025-02-10,Y,Y
+CRS142,Equity Research - Foundations,Finance & Accounting,Beginner,Self-Paced,INS064,20,34,2199,English,2024-02-25,2024-07-12,Y,N
+CRS143,Equity Research - Practitioner,Finance & Accounting,Intermediate,Self-Paced,INS066,30,46,2899,Hinglish,2021-12-20,2024-08-14,Y,Y
+CRS144,Equity Research - Advanced Masterclass,Finance & Accounting,Advanced,Live Cohort,INS061,107,189,40299,English,2024-09-29,2024-09-29,Y,Y
+CRS145,SEO Mastery - Foundations,Digital Marketing,Beginner,Self-Paced,INS075,11,20,599,English,2021-09-27,2025-12-30,Y,N
+CRS146,SEO Mastery - Practitioner,Digital Marketing,Intermediate,Self-Paced,INS083,34,64,2399,English,2022-04-23,2024-12-14,Y,N
+CRS147,SEO Mastery - Advanced Masterclass,Digital Marketing,Advanced,Hybrid,INS082,41,56,5899,Hinglish,2023-04-05,2025-02-10,Y,Y
+CRS148,Performance Marketing - Foundations,Digital Marketing,Beginner,Self-Paced,INS080,20,42,1699,English,2021-07-18,2021-10-06,N,N
+CRS149,Performance Marketing - Practitioner,Digital Marketing,Intermediate,Self-Paced,INS077,31,48,3399,English,2022-12-30,2025-04-28,Y,Y
+CRS150,Performance Marketing - Advanced Masterclass,Digital Marketing,Advanced,Hybrid,INS080,63,119,10499,English,2021-04-12,2025-07-07,Y,Y
+CRS151,Social Media Strategy - Foundations,Digital Marketing,Beginner,Self-Paced,INS082,15,22,1199,Hinglish,2023-08-26,2025-05-05,Y,N
+CRS152,Social Media Strategy - Practitioner,Digital Marketing,Intermediate,Hybrid,INS073,40,73,9899,Hinglish,2024-05-26,2024-06-15,Y,N
+CRS153,Social Media Strategy - Advanced Masterclass,Digital Marketing,Advanced,Self-Paced,INS082,24,34,4899,English,2022-01-31,2022-03-29,N,Y
+CRS154,Content Marketing - Foundations,Digital Marketing,Beginner,Self-Paced,INS073,14,27,1199,Hinglish,2022-05-07,2022-07-23,Y,Y
+CRS155,Content Marketing - Practitioner,Digital Marketing,Intermediate,Self-Paced,INS081,29,51,2999,Hinglish,2025-07-27,2025-08-08,Y,Y
+CRS156,Content Marketing - Advanced Masterclass,Digital Marketing,Advanced,Hybrid,INS076,0,84,9899,English,2025-07-23,2025-08-09,Y,N
+CRS157,Email Marketing Automation - Foundations,Digital Marketing,Beginner,Self-Paced,INS074,14,26,1599,Hinglish,2023-08-12,2023-10-16,Y,N
+CRS158,Email Marketing Automation - Practitioner,Digital Marketing,Intermediate,Hybrid,INS084,34,45,9699,English,2021-06-07,2025-02-18,N,Y
+CRS159,Email Marketing Automation - Advanced Masterclass,Digital Marketing,Advanced,Self-Paced,INS078,49,66,3899,Hinglish,2022-04-25,2025-04-05,Y,Y
+CRS160,Marketing Analytics - Foundations,Digital Marketing,Beginner,Self-Paced,INS081,16,34,1599,English,2022-11-22,2025-02-13,Y,N
+CRS161,Marketing Analytics - Practitioner,Digital Marketing,Intermediate,Self-Paced,INS084,16,33,1699,Hinglish,2022-10-05,2024-10-04,Y,Y
+CRS162,Marketing Analytics - Advanced Masterclass,Digital Marketing,Advanced,Hybrid,INS079,69,148,9899,Hindi,2020-12-16,2025-08-18,Y,Y
+CRS163,Influencer Marketing - Foundations,Digital Marketing,Beginner,Self-Paced,INS079,13,16,1399,Hinglish,2024-02-29,2025-09-06,N,N
+CRS164,Influencer Marketing - Practitioner,Digital Marketing,Intermediate,Hybrid,INS081,54,83,7299,English,2023-06-29,2023-08-12,N,Y
+CRS165,Influencer Marketing - Advanced Masterclass,Digital Marketing,Advanced,Self-Paced,INS078,24,39,3799,English,2021-11-06,2024-06-13,Y,Y
+CRS166,Brand Building - Foundations,Digital Marketing,Beginner,Self-Paced,INS080,15,18,1199,English,2025-08-08,2025-12-04,Y,Y
+CRS167,Brand Building - Practitioner,Digital Marketing,Intermediate,Self-Paced,INS079,35,47,1799,Hinglish,2022-11-02,2022-12-03,Y,N
+CRS168,Brand Building - Advanced Masterclass,Digital Marketing,Advanced,Hybrid,INS076,38,73,6899,Hinglish,2022-05-04,2024-11-05,Y,Y
+CRS169,UI/UX Design Fundamentals - Foundations,UI/UX & Design,Beginner,Self-Paced,INS088,16,22,599,English,2022-04-12,2024-03-30,Y,Y
+CRS170,UI/UX Design Fundamentals - Practitioner,UI/UX & Design,Intermediate,Self-Paced,INS094,24,41,2699,English,2024-09-23,2024-12-27,Y,Y
+CRS171,UI/UX Design Fundamentals - Advanced Masterclass,UI/UX & Design,Advanced,Self-Paced,INS094,54,98,5799,English,2024-04-06,2024-07-30,Y,Y
+CRS172,Figma Masterclass - Foundations,UI/UX & Design,Beginner,Self-Paced,INS090,10,15,499,Hindi,2022-09-08,2024-09-21,Y,N
+CRS173,Figma Masterclass - Practitioner,UI/UX & Design,Intermediate,Self-Paced,INS087,32,67,3799,English,2021-10-19,2021-11-27,N,N
+CRS174,Figma Masterclass - Advanced Masterclass,UI/UX & Design,Advanced,Self-Paced,INS087,22,27,6599,Hinglish,2022-07-29,2025-08-09,N,N
+CRS175,Graphic Design with Canva - Foundations,UI/UX & Design,Beginner,Self-Paced,INS085,11,21,599,English,2023-01-29,2023-08-24,N,N
+CRS176,Graphic Design with Canva - Practitioner,UI/UX & Design,Intermediate,Self-Paced,INS091,20,26,1599,English,2024-03-17,2024-06-09,Y,Y
+CRS177,Graphic Design with Canva - Advanced Masterclass,UI/UX & Design,Advanced,Hybrid,INS092,45,60,7399,English,2025-05-12,2025-05-12,Y,N
+CRS178,Motion Graphics - Foundations,UI/UX & Design,Beginner,Self-Paced,INS094,18,35,799,English,2022-08-08,2024-03-30,Y,N
+CRS179,Motion Graphics - Practitioner,UI/UX & Design,Intermediate,Self-Paced,INS086,13,17,2799,Tamil,2022-05-13,2022-10-22,Y,Y
+CRS180,Motion Graphics - Advanced Masterclass,UI/UX & Design,Advanced,Self-Paced,INS093,31,40,3599,Hinglish,2023-03-17,2025-10-11,N,Y
+CRS181,Design Systems - Foundations,UI/UX & Design,Beginner,Self-Paced,INS096,16,22,1399,English,2024-09-04,2025-02-28,Y,N
+CRS182,Design Systems - Practitioner,UI/UX & Design,Intermediate,Self-Paced,INS085,21,37,3299,English,2021-11-29,2022-01-13,Y,Y
+CRS183,Design Systems - Advanced Masterclass,UI/UX & Design,Advanced,Hybrid,INS095,47,99,8799,English,2024-03-08,2024-08-05,Y,N
+CRS184,User Research - Foundations,UI/UX & Design,,Self-Paced,INS093,12,21,899,Hindi,2022-04-12,2022-07-30,Y,N
+CRS185,User Research - Practitioner,UI/UX & Design,Intermediate,Self-Paced,INS088,25,53,2099,Hindi,2021-01-28,2021-03-29,Y,Y
+CRS186,User Research - Advanced Masterclass,UI/UX & Design,Advanced,Hybrid,INS090,35,65,5499,Tamil,2023-06-25,2024-09-19,Y,Y
+CRS187,Video Editing - Foundations,UI/UX & Design,,Self-Paced,INS094,18,22,599,Hinglish,2025-06-14,2025-08-16,Y,Y
+CRS188,Video Editing - Practitioner,UI/UX & Design,Intermediate,Self-Paced,INS086,34,55,3799,English,2024-03-03,2024-03-07,Y,Y
+CRS189,Video Editing - Advanced Masterclass,UI/UX & Design,Advanced,Hybrid,INS091,35,59,11899,Hinglish,2025-06-28,2025-08-03,Y,Y
+CRS190,Photography Basics - Foundations,UI/UX & Design,Beginner,Self-Paced,INS089,19,33,1199,English,2023-03-29,2024-01-17,Y,Y
+CRS191,Photography Basics - Practitioner,UI/UX & Design,Intermediate,Self-Paced,INS086,23,47,1899,Hindi,2022-03-07,2024-03-28,Y,Y
+CRS192,Photography Basics - Advanced Masterclass,UI/UX & Design,Advanced,Self-Paced,INS088,50,82,5799,Hindi,2025-01-08,2025-12-26,N,N
+CRS193,Public Speaking - Foundations,Personal Development,Beginner,Self-Paced,INS101,10,16,499,English,2021-10-29,2025-11-28,Y,N
+CRS194,Public Speaking - Practitioner,Personal Development,Intermediate,Self-Paced,INS099,29,52,2499,English,2022-07-11,2025-05-07,Y,Y
+CRS195,Public Speaking - Advanced Masterclass,Personal Development,Advanced,Hybrid,INS102,53,112,7399,Hinglish,2025-05-19,2025-08-23,Y,Y
+CRS196,Time Management - Foundations,Personal Development,Beginner,Self-Paced,INS097,13,21,799,Hinglish,2024-09-27,2025-04-26,Y,N
+CRS197,Time Management - Practitioner,Personal Development,Intermediate,Hybrid,INS107,46,57,7299,English,2023-04-02,2023-05-27,N,Y
+CRS198,Time Management - Advanced Masterclass,Personal Development,Advanced,Self-Paced,INS097,47,80,4599,Hinglish,2024-12-21,2024-12-21,Y,Y
+CRS199,Leadership Skills - Foundations,Personal Development,Beginner,Self-Paced,INS106,8,16,1399,English,2024-08-30,2025-09-01,Y,Y
+CRS200,Leadership Skills - Practitioner,Personal Development,Intermediate,Self-Paced,INS098,18,38,2999,Hinglish,2022-08-05,2022-11-25,Y,Y
+CRS201,Leadership Skills - Advanced Masterclass,Personal Development,Advanced,Self-Paced,INS098,30,59,5199,Hinglish,2023-09-15,2025-11-30,N,N
+CRS202,Interview Preparation - Foundations,Personal Development,Beginner,Self-Paced,INS103,18,27,1199,English,2023-03-26,2024-09-23,Y,Y
+CRS203,Interview Preparation - Practitioner,Personal Development,Intermediate,Self-Paced,INS108,12,26,1499,English,2020-09-02,2024-11-15,Y,Y
+CRS204,Interview Preparation - Advanced Masterclass,Personal Development,Advanced,Hybrid,INS104,30,36,6899,Hinglish,2024-10-06,2024-10-17,Y,Y
+CRS205,Resume & LinkedIn Branding - Foundations,Personal Development,Beginner,Self-Paced,INS104,12,17,1499,English,2020-10-29,2021-02-12,Y,N
+CRS206,Resume & LinkedIn Branding - Practitioner,Personal Development,Intermediate,Self-Paced,INS103,15,32,2299,Hinglish,2024-02-25,2024-03-12,N,Y
+CRS207,Resume & LinkedIn Branding - Advanced Masterclass,Personal Development,Advanced,Self-Paced,INS107,47,79,3599,Hindi,2022-07-24,2022-08-20,Y,N
+CRS208,Emotional Intelligence - Foundations,Personal Development,Beginner,Self-Paced,INS106,12,21,599,Hindi,2021-10-12,2025-07-10,Y,N
+CRS209,Emotional Intelligence - Practitioner,Personal Development,Intermediate,Self-Paced,INS100,24,41,1899,English,2024-09-08,2024-12-27,Y,Y
+CRS210,Emotional Intelligence - Advanced Masterclass,Personal Development,Advanced,Hybrid,INS102,60,120,7299,Hinglish,2025-07-22,2025-08-26,Y,Y
+CRS211,Negotiation Skills - Foundations,Personal Development,Beginner,Self-Paced,INS108,12,24,999,Hinglish,2022-11-24,2024-12-30,Y,Y
+CRS212,Negotiation Skills - Practitioner,Personal Development,Intermediate,Hybrid,INS105,64,95,7799,Hindi,2024-09-26,2024-11-07,Y,Y
+CRS213,Negotiation Skills - Advanced Masterclass,Personal Development,Advanced,Self-Paced,INS101,20,33,5099,English,2024-04-05,2024-05-04,N,Y
+CRS214,Critical Thinking - Foundations,Personal Development,Beginner,Self-Paced,INS097,20,25,1199,English,2021-05-06,2021-05-16,Y,N
+CRS215,Critical Thinking - Practitioner,Personal Development,Intermediate,Hybrid,INS099,52,90,6799,English,2023-04-21,2025-12-24,Y,Y
+CRS216,Critical Thinking - Advanced Masterclass,Personal Development,Advanced,Self-Paced,INS105,20,42,3099,English,2023-03-19,2024-12-09,Y,Y
+CRS217,Spoken English - Foundations,Languages,Beginner,Self-Paced,INS109,6,7,1399,English,2025-01-06,2025-04-10,Y,N
+CRS218,Spoken English - Practitioner,Languages,Intermediate,Self-Paced,INS112,25,43,2899,English,2024-11-24,2024-12-15,Y,Y
+CRS219,Spoken English - Advanced Masterclass,Languages,Advanced,Self-Paced,INS110,53,99,0,English,2024-09-14,2024-11-06,Y,Y
+CRS220,IELTS Preparation - Foundations,Languages,Beginner,Self-Paced,INS120,17,36,-999,English,2022-01-20,2022-03-29,Y,N
+CRS221,IELTS Preparation - Practitioner,Languages,Intermediate,Self-Paced,INS111,28,48,2299,English,2021-07-12,2021-09-01,N,Y
+CRS222,IELTS Preparation - Advanced Masterclass,Languages,Advanced,Self-Paced,INS114,33,52,3699,English,2024-05-04,2024-06-11,Y,Y
+CRS223,German for Beginners - Foundations,Languages,Beginner,Hybrid,INS111,60,126,8599,English,2025-07-20,2025-11-18,Y,Y
+CRS224,German for Beginners - Practitioner,Languages,Intermediate,Self-Paced,INS118,17,24,1099,Hinglish,2020-09-29,2020-12-06,Y,Y
+CRS225,German for Beginners - Advanced Masterclass,Languages,Advanced,Self-Paced,INS112,27,53,3999,English,2023-05-23,2023-09-04,N,Y
+CRS226,French for Beginners - Foundations,Languages,Beginner,Self-Paced,INS118,18,35,1499,English,2021-06-08,2025-07-23,Y,Y
+CRS227,French for Beginners - Practitioner,Languages,Intermediate,Self-Paced,INS115,13,24,1599,Hinglish,2024-04-06,2024-07-10,Y,Y
+CRS228,French for Beginners - Advanced Masterclass,Languages,Advanced,Hybrid,INS116,45,67,7799,English,2022-01-02,2025-12-20,Y,N
+CRS229,Business English - Foundations,Languages,Beginner,Self-Paced,INS119,11,21,699,English,2024-12-18,2025-10-10,Y,Y
+CRS230,Business English - Practitioner,Languages,Intermediate,Self-Paced,INS114,33,44,2899,English,2022-01-18,2022-03-01,Y,Y
+CRS231,Business English - Advanced Masterclass,Languages,Advanced,Hybrid,INS109,50,67,4299,English,2020-07-06,2025-06-24,Y,Y
+CRS232,Japanese (JLPT N5) - Foundations,Languages,Beginner,Self-Paced,INS113,7,14,699,English,2025-02-25,2025-09-20,Y,N
+CRS233,Japanese (JLPT N5) - Practitioner,Languages,,Hybrid,INS112,31,41,6499,English,2023-08-25,2025-03-31,N,N
+CRS234,Japanese (JLPT N5) - Advanced Masterclass,Languages,Advanced,Self-Paced,INS119,40,62,3799,English,2023-12-07,2024-03-07,Y,Y
+CRS235,Spanish Basics - Foundations,Languages,Beginner,Self-Paced,INS118,14,29,699,English,2022-01-13,2022-04-12,Y,N
+CRS236,Spanish Basics - Practitioner,Languages,Intermediate,Hybrid,INS117,62,108,6899,English,2024-04-03,2024-09-13,Y,Y
+CRS237,Spanish Basics - Advanced Masterclass,Languages,Advanced,Self-Paced,INS117,30,43,3099,Hinglish,2022-06-10,2025-12-25,Y,Y
+CRS238,Hindi Writing Skills - Foundations,Languages,Beginner,Self-Paced,INS118,12,20,399,English,2024-01-05,2024-07-16,N,N
+CRS239,Hindi Writing Skills - Practitioner,Languages,Intermediate,Self-Paced,INS120,17,21,1799,English,2021-05-31,2025-11-07,Y,Y
+CRS240,Hindi Writing Skills - Advanced Masterclass,Languages,Advanced,Hybrid,INS113,58,89,8199,English,2022-10-10,2024-05-01,Y,Y
+CRS241,Business Analytics Case Studies - Advanced Masterclass,Data & Analytics,Advanced,Live Cohort,INS010,129,156,48838,Hinglish,2025-07-16,2025-09-13,N,N
+CRS242,SQL for Analysts - Practitioner,Data and Analytics,Intermediate,Self-Paced,INS009,16,30,3188,English,2021-11-08,2022-02-01,Y,Y
+CRS243,Negotiation Skills - Advanced Masterclass,Personal Development,Advanced,Self-Paced,INS101,20,33,5608,English,2024-04-05,2024-05-04,N,Y
+CRS244,Terraform Infrastructure - Advanced Masterclass,Cloud & DevOps,Advanced,Live Cohort,INS046,96,115,25829,English,2023-03-06,2025-11-20,Y,Y
+CRS245,CI/CD Pipelines - Foundations,cloud devops,Beginner,Hybrid,INS037,41,55,0,English,2023-05-18,2024-02-03,N,Y
+CRS246,Email Marketing Automation - Advanced Masterclass,Digital Marketing,Advanced,Self-Paced,INS078,49,66,3509,Hinglish,2022-04-25,2025-04-05,Y,Y

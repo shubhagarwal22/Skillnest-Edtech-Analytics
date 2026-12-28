@@ -1,0 +1,121 @@
+instructor_id,instructor_name,city,expertise_area,years_experience,rating,joined_date,employment_type,revenue_share_pct
+INS001,Naveen Iyer,Indore,Data & Analytics,22,4.1,2020-02-22,Full-Time,30
+INS002,Lakshmi Thakur,Delhi,Data & Analytics,22,4.1,2020-04-12,Full-Time,26
+INS003,Priya Saxena,Hyderabad,Data & Analytics,20,4.0,2021-06-08,Guest,42
+INS004,Radhika Menon,Hyderabad,Data & Analytics,22,5.0,2023-07-02,Full-Time,28
+INS005,Varun Kulkarni,Delhi,Data & Analytics,16,4.8,2019-03-05,Full-Time,27
+INS006,Shruti Verma,Indore,Data & Analytics,3,3.7,2024-05-09,Part-Time,36
+INS007,Yash Kaur,Lucknow,Data & Analytics,15,3.9,2024-10-31,Guest,44
+INS008,Ananya Trivedi,Mumbai,Data & Analytics,6,0,2020-02-06,Full-Time,26
+INS009,Komal Bhatia,Jaipur,Data & Analytics,3,5.6,2019-04-12,Full-Time,29
+INS010,Rashi Bose,Pune,Data & Analytics,4,4.5,2019-06-06,Full-Time,28
+INS011,Suresh Sharma,Bengaluru,Data & Analytics,18,4.3,2021-04-07,Guest,46
+INS012,Isha Das,Kolkata,Data & Analytics,22,3.8,2023-02-28,Guest,42
+INS013,Priya Yadav,Chennai,Programming,23,4.5,2024-01-22,Full-Time,25
+INS014,Amit Ghosh,Kolkata,Programming,6,5.0,2021-10-20,Full-Time,26
+INS015,Siddharth Chavan,Ahmedabad,Programming,13,3.9,2021-10-30,Full-Time,26
+INS016,Kritika Sinha,Bengaluru,Programming,15,4.4,2022-12-03,Guest,45
+INS017,Komal Mehta,Delhi,Programming,3,4.8,2024-11-25,Full-Time,26
+INS018,Mayank Pandey,Bengaluru,Programming,16,4.2,2022-07-20,Full-Time,29
+INS019,Sonal Chavan,Hyderabad,Programming,5,4.0,2024-11-09,Full-Time,30
+INS020,Tushar Gupta,Chennai,Programming,-2,4.1,2023-05-03,Part-Time,34
+INS021,Sandeep Das,Chennai,Programming,23,4.2,2020-10-11,Full-Time,25
+INS022,Bhavna Jadhav,Chandigarh,Programming,14,4.2,2022-10-15,Guest,48
+INS023,Ritu Bhatia,Bengaluru,Programming,16,4.1,2023-07-22,Full-Time,30
+INS024,Sandeep Rao,Delhi,Programming,21,4.4,2019-05-02,Guest,48
+INS025,Komal Ansari,Delhi,AI & Machine Learning,12,3.7,2021-01-11,Guest,47
+INS026,Arjun Thakur,Bhopal,AI & Machine Learning,22,4.4,2019-05-06,Full-Time,25
+INS027,Payal Chatterjee,Delhi,AI & Machine Learning,21,4.7,2019-12-25,Guest,43
+INS028,Kunal Joshi,Kochi,AI & Machine Learning,13,4.5,2021-03-15,Guest,45
+INS029,Payal Singh,Chennai,AI & Machine Learning,12,3.8,2021-03-20,Part-Time,36
+INS030,Pranav Bhat,Kolkata,AI & Machine Learning,12,4.1,2024-12-16,Guest,40
+INS031,Riya Trivedi,Ahmedabad,AI & Machine Learning,7,4.1,2019-04-24,Guest,50
+INS032,Arjun Chatterjee,Ahmedabad,AI & Machine Learning,17,4.5,2019-08-12,Part-Time,35
+INS033,Vishal Kale,Coimbatore,AI & Machine Learning,25,3.6,2019-09-12,Part-Time,33
+INS034,Priya Banerjee,Ahmedabad,AI & Machine Learning,8,4.4,2024-09-10,Guest,43
+INS035,Riya Thakur,Nagpur,AI & Machine Learning,7,3.8,2023-02-12,Part-Time,36
+INS036,Siddharth Yadav,Pune,AI & Machine Learning,5,4.2,2021-04-28,Full-Time,25
+INS037,Mansi Iyer,Chennai,Cloud & DevOps,3,0,2020-03-23,Full-Time,31
+INS038,Tushar Kapoor,Jaipur,Cloud & DevOps,5,4.3,2024-04-10,Part-Time,37
+INS039,Harsh Saxena,Lucknow,Cloud & DevOps,22,4.2,2023-11-16,Part-Time,39
+INS040,Ritu Sinha,Chennai,Cloud & DevOps,16,3.9,2019-03-31,Full-Time,30
+INS041,Arjun Bhatia,Bengaluru,Cloud & DevOps,25,4.2,2024-11-26,Part-Time,33
+INS042,Kritika Kale,Jaipur,Cloud & DevOps,19,3.9,2024-04-10,Part-Time,38
+INS043,Riya Rao,Indore,Cloud & DevOps,19,4.2,2021-06-22,Full-Time,32
+INS044,Kunal Naidu,Delhi,Cloud & DevOps,24,3.6,2023-10-21,Guest,42
+INS045,Ankit Chopra,Pune,Cloud & DevOps,8,4.0,2024-09-30,Guest,44
+INS046,Kritika Iyer,Delhi,Cloud & DevOps,12,4.4,2024-06-02,Full-Time,
+INS047,Aishwarya Shinde,Mumbai,Cloud & DevOps,12,4.3,2020-05-09,Part-Time,36
+INS048,Trisha Sharma,Chennai,Cloud & DevOps,16,4.2,2024-01-30,Part-Time,32
+INS049,Radhika Malhotra,Bengaluru,Business & Management,17,3.6,2024-04-19,Full-Time,25
+INS050,Komal Ansari,Ahmedabad,Business & Management,4,4.0,2020-05-05,Guest,42
+INS051,Payal Pandey,Chennai,Business & Management,20,4.3,2022-01-24,Guest,40
+INS052,Swati Jain,Lucknow,Business & Management,21,4.1,2023-12-29,Guest,41
+INS053,Lakshmi Rao,Pune,Business & Management,8,3.9,2024-07-31,Guest,50
+INS054,Ananya Joshi,Lucknow,Business & Management,8,4.4,2024-10-24,Guest,50
+INS055,Rashi Gaikwad,Kolkata,Business & Management,25,4.7,2020-10-09,Part-Time,38
+INS056,Swati Fernandes,Nagpur,Business & Management,23,4.6,2021-01-21,Full-Time,26
+INS057,Mansi Kapoor,Mumbai,Business & Management,24,4.8,2019-01-06,Full-Time,31
+INS058,Sakshi Bose,Delhi,Business & Management,13,4.4,2021-10-04,Full-Time,28
+INS059,Rohan Reddy,Indore,Business & Management,10,4.2,2020-11-22,Full-Time,32
+INS060,Suresh Verma,Hyderabad,Business & Management,15,4.7,2020-01-30,Part-Time,35
+INS061,Priya Patil,Coimbatore,Finance & Accounting,15,4.4,2021-08-11,Part-Time,33
+INS062,Mayank Chatterjee,Indore,Finance & Accounting,15,5.9,2020-08-24,Guest,41
+INS063,Siddharth Yadav,Kolkata,Finance & Accounting,24,4.6,2019-02-19,Part-Time,38
+INS064,Ankit Kaur,Mumbai,Finance & Accounting,19,4.0,2022-05-13,Full-Time,30
+INS065,Radhika Gaikwad,Jaipur,Finance & Accounting,17,4.3,2019-10-09,Part-Time,32
+INS066,Ananya Trivedi,Bhopal,Finance & Accounting,4,3.9,2023-02-20,Part-Time,32
+INS067,Sameer Shinde,Delhi,Finance & Accounting,4,4.2,2024-05-08,Guest,40
+INS068,Shruti Joshi,Kolkata,Finance & Accounting,15,4.7,2021-03-31,Part-Time,40
+INS069,Rajat Chatterjee,Bengaluru,Finance & Accounting,15,4.1,2024-03-17,Full-Time,27
+INS070,Kavya Jadhav,Delhi,Finance & Accounting,20,4.7,2020-03-30,Part-Time,34
+INS071,Trisha Deshmukh,Delhi,Finance & Accounting,6,4.3,2024-09-05,Part-Time,39
+INS072,Ananya Bhat,Pune,Finance & Accounting,23,3.9,2022-05-25,Guest,41
+INS073,Tejas Jadhav,Bhopal,Digital Marketing,22,3.7,2022-11-13,Part-Time,39
+INS074,Vishal Sinha,Mumbai,Digital Marketing,20,5.0,2023-09-01,Part-Time,37
+INS075,Rajat Sharma,Coimbatore,Digital Marketing,22,4.2,2024-06-13,Full-Time,31
+INS076,Harini Singh,Pune,Digital Marketing,25,4.2,2023-11-15,Guest,42
+INS077,Mansi Sinha,Bengaluru,Digital Marketing,10,4.6,2023-09-23,Full-Time,27
+INS078,Priya Shinde,Delhi,Digital Marketing,18,4.7,2019-01-12,Part-Time,40
+INS079,Pranav Thakur,Kochi,Digital Marketing,25,4.8,2020-09-15,Part-Time,40
+INS080,Kunal Bose,Kolkata,Digital Marketing,16,3.5,2024-06-01,Full-Time,31
+INS081,Aarti Patil,Indore,Digital Marketing,19,4.0,2022-04-29,Full-Time,32
+INS082,Anjali Kapoor,Bengaluru,Digital Marketing,8,4.3,2024-03-19,Part-Time,38
+INS083,Nikhil Banerjee,Bhopal,Digital Marketing,24,4.0,2024-08-24,Guest,41
+INS084,Trisha Menon,Coimbatore,Digital Marketing,9,4.5,2019-01-06,Part-Time,33
+INS085,Sneha Trivedi,Ahmedabad,UI/UX & Design,25,4.3,2020-10-20,Full-Time,31
+INS086,Varun Jadhav,Bhopal,UI/UX & Design,10,3.8,2023-01-24,Part-Time,38
+INS087,Bhavna Sinha,Pune,UI/UX & Design,15,4.6,2022-08-10,Part-Time,36
+INS088,Manish Verma,Delhi,UI/UX & Design,19,4.0,2019-01-10,Part-Time,36
+INS089,Vishal Yadav,Hyderabad,UI/UX & Design,22,4.0,2023-04-16,Guest,46
+INS090,Priya Pillai,Jaipur,UI/UX & Design,18,3.9,2019-06-02,Part-Time,40
+INS091,Ananya Yadav,Bhopal,UI/UX & Design,24,4.4,2019-08-09,Part-Time,33
+INS092,Bhavna Chatterjee,Bhopal,UI/UX & Design,9,3.3,2021-08-27,Full-Time,27
+INS093,Sneha Singh,Hyderabad,UI/UX & Design,19,4.7,2024-01-18,Guest,47
+INS094,Simran Patel,Delhi,UI/UX & Design,4,4.4,2020-04-15,Full-Time,
+INS095,Nikhil Shinde,Delhi,UI/UX & Design,18,4.3,2023-01-17,Full-Time,28
+INS096,Gaurav Mishra,Chandigarh,UI/UX & Design,19,4.0,2022-06-30,Part-Time,36
+INS097,Isha Singh,Ahmedabad,Personal Development,25,3.6,2019-06-29,Part-Time,
+INS098,Mansi Mishra,Jaipur,Personal Development,8,3.9,2019-09-30,Full-Time,31
+INS099,Sameer Yadav,Nagpur,Personal Development,23,4.1,2020-02-23,Part-Time,32
+INS100,Siddharth Sharma,Mumbai,Personal Development,4,6.2,2019-04-05,Full-Time,32
+INS101,Aarti Iyer,Kolkata,Personal Development,6,4.5,2023-02-06,Part-Time,36
+INS102,Sakshi Rao,Indore,Personal Development,-5,4.2,2021-07-27,Full-Time,30
+INS103,Nisha Sinha,Pune,Personal Development,21,4.6,2023-06-26,Full-Time,28
+INS104,Ritu Jadhav,Hyderabad,Personal Development,20,4.2,2021-04-11,Part-Time,39
+INS105,Ritu Banerjee,Delhi,Personal Development,17,3.8,2020-10-29,Full-Time,25
+INS106,Neha Ansari,Mumbai,Personal Development,16,4.5,2020-11-12,Part-Time,36
+INS107,Harini Gill,Hyderabad,Personal Development,24,4.7,2023-06-19,Guest,47
+INS108,Mayank Gill,Bengaluru,Personal Development,22,4.9,2022-07-13,Full-Time,32
+INS109,Vidya Thakur,Bengaluru,Languages,18,4.8,2023-04-14,Part-Time,34
+INS110,Rashi Banerjee,Chennai,Languages,20,4.8,2022-04-06,Part-Time,37
+INS111,Harsh Nair,Mumbai,Languages,17,4.2,2022-12-29,Part-Time,34
+INS112,Vivek Menon,Kochi,Languages,20,4.2,2023-12-19,Part-Time,37
+INS113,Trisha Bhat,Coimbatore,Languages,9,4.6,2024-04-26,Guest,43
+INS114,Ramesh Pawar,Bengaluru,Languages,16,4.6,2021-11-23,Full-Time,30
+INS115,Payal Shinde,Delhi,Languages,11,4.0,2020-10-20,Guest,50
+INS116,Manish Saxena,Lucknow,Languages,20,4.5,2020-03-09,Part-Time,
+INS117,Payal Saxena,Indore,Languages,25,4.7,2021-01-20,Full-Time,31
+INS118,Mansi Deshmukh,Bengaluru,Languages,21,4.2,2024-02-18,Part-Time,35
+INS119,Rahul Chatterjee,Pune,Languages,10,4.6,2019-07-27,Part-Time,33
+INS120,Amit Jain,Delhi,Languages,4,4.3,2024-04-01,Full-Time,29

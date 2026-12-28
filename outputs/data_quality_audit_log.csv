@@ -1,0 +1,41 @@
+Table,Issue,Records_Affected,Remediation
+learners,Duplicate learner_id rows,90,Dropped exact duplicates
+learners,"City casing, whitespace & legacy names (Bombay/Bangalore)",498,Standardized city names
+learners,Gender casing/abbreviation variants & nulls,1659,Standardized to 4 clean values
+learners,Impossible ages (<15 or >70) & nulls,461,Nullified outliers & imputed median (26)
+learners,Mixed signup_date formats (DD-MM-YYYY vs YYYY-MM-DD),225,Unified to ISO datetime
+learners,Missing acquisition_channel,372,Imputed as Unknown
+instructors,Negative years_experience,2,Imputed with valid median experience
+instructors,Out-of-range ratings (0.0 or >5.0),5,Imputed with valid median rating
+instructors,Missing revenue_share_pct,4,Imputed with employment_type median
+courses,Non-standard category names,12,Mapped to 10 canonical categories
+courses,Missing level (4) & language (5),9,Imputed with modal values
+courses,Zero or negative list_price,4,Backfilled from valid transaction prices
+courses,Zero duration_hours,3,Imputed with median duration
+marketing_campaigns,Inconsistent Pan-India city labels,13,Standardized to Pan-India
+marketing_campaigns,end_date earlier than start_date,8,Swapped start_date and end_date
+marketing_campaigns,clicks > impressions (CTR > 100%),10,Set invalid CTR to NaN & flagged
+marketing_campaigns,"Zero budget (5), null impressions (4), null roi_pct (5)",14,Recomputed clean ROI where budget > 0
+enrollments,Duplicate rows (exact + stale progress snapshots),245,Deduplicated keeping highest progress
+enrollments,Inconsistent enrollment_status casing,784,Standardized to 5 statuses
+enrollments,"Orphan FKs (40 learner, 15 course, 12 campaign)",67,Flagged orphan IDs; nullified CMP999
+enrollments,Invalid discount_pct (<0% or >100%),15,Recalculated from discount_amount / list_price
+enrollments,amount_payable != net_price + gst_amount,180,Recalculated amount_payable
+enrollments,Out-of-bounds progress_pct (<0% or >100%),30,"Clipped to [0, 100]"
+enrollments,completion_date earlier than enrollment_datetime,35,Set impossible completion_date to NaT
+payments,Duplicate payment_id rows,60,Dropped exact duplicates
+payments,Payment method variants (24) & nulls,2218,Standardized to 6 methods + Unknown
+payments,Payment status casing variants,600,Standardized to Success/Failed/Refunded
+payments,Orphan enrollment_id in payments,20,Flagged 20 orphan payment records
+payments,Over-refunds (refund_amount > payment_amount),15,Capped at payment_amount & flagged
+learning_sessions,Duplicate session_id rows,300,Dropped exact duplicates
+learning_sessions,Invalid duration_min (negative or >300 min),110,Replaced negative w/ median; capped >300
+learning_sessions,Negative lessons_completed,20,Floored at 0
+learning_sessions,quiz_score_pct > 100%,40,Capped at 100%
+learning_sessions,Missing device_type,7420,Imputed as Unknown
+course_reviews,Duplicate review_id rows,80,Dropped exact duplicates
+course_reviews,Out-of-range rating & instructor_rating,70,"Nullified invalid scores outside [1, 5]"
+support_tickets,Duplicate ticket_id rows,100,Dropped exact duplicates
+support_tickets,Inconsistent priority & status casing,431,Standardized casing
+support_tickets,Negative resolution_hours,25,Set impossible negative times to NaN
+support_tickets,Out-of-range csat_score,20,"Nullified invalid scores outside [1, 5]"
